@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 84" width="380" height="84" role="img" aria-label="ShieldInsurance">
+  
+  <g transform="translate(12, 12)">
+    
+    <path d="M28 4 L50 12 V28 C50 42.5 40.5 52.8 28 57.5 C15.5 52.8 6 42.5 6 28 V12 Z" fill="#14281D" />
+
+    
+    <path d="M28 9.5 L45 16 V28 C45 39.2 37.6 47.4 28 51.5 Z" fill="#15803D" opacity="0.35" />
+    <path d="M28 9.5 V51.5 C18.4 47.4 11 39.2 11 28 V16 Z" fill="#D6D3D1" opacity="0.12" />
+
+    
+    <line x1="17" y1="26" x2="39" y2="26" stroke="#4ADE80" stroke-width="3.4" stroke-linecap="round" />
+    <line x1="28" y1="26" x2="28" y2="41" stroke="#F0FDF4" stroke-width="3.4" stroke-linecap="round" />
+    <circle cx="28" cy="26" r="2.6" fill="#4ADE80" />
+  </g>
+
+  
+  <text x="80" y="52" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5" fill="#14281D">
+    Shield<tspan fill="#15803D" font-weight="600">Insurance</tspan>
+  </text>
+</svg>

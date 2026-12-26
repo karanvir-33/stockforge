@@ -1,0 +1,12 @@
+<svg width="148" height="18" viewBox="0 0 148 18" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="OptionsForge">
+  
+  <rect x="0.5" y="0.5" width="17" height="17" rx="3.2" fill="#1C1917" />
+  <path d="M4.2 13.8 L8.5 9.2 L13.8 4.2" stroke="#FB7185" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M8.5 9.2 H13.5" stroke="#E11D48" stroke-width="2" stroke-linecap="round" />
+  <circle cx="13.8" cy="4.2" r="1.5" fill="#FFE4E6" />
+
+  
+  <text x="23" y="13.5" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.5" fill="#1C1917">
+    OPTIONS<tspan fill="#E11D48" font-weight="600">FORGE</tspan>
+  </text>
+</svg>

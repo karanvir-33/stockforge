@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 84" width="360" height="84" role="img" aria-label="AlgoBuilder">
+  
+  <g transform="translate(12, 13)">
+    <rect x="0" y="0" width="58" height="58" rx="10" fill="#111827" />
+    
+    
+    <circle cx="12" cy="12" r="1.2" fill="#374151" />
+    <circle cx="46" cy="12" r="1.2" fill="#374151" />
+    <circle cx="12" cy="46" r="1.2" fill="#374151" />
+    <circle cx="46" cy="46" r="1.2" fill="#374151" />
+
+    
+    <path d="M16 43 L25 16 L31 16 L22 43 Z" fill="#10B981" />
+    
+    
+    <path d="M31 16 L37 16 L43 34 L36 34 Z" fill="#059669" />
+    
+    
+    <rect x="21" y="29" width="15" height="5" rx="1" fill="#F9FAFB" />
+    
+    
+    <rect x="37" y="37" width="7" height="7" rx="1.5" fill="#F59E0B" />
+  </g>
+
+  
+  <text x="84" y="52" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.6" fill="#111827">
+    Algo<tspan fill="#059669" font-weight="600">Builder</tspan>
+  </text>
+</svg>
